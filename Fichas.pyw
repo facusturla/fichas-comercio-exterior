@@ -195,7 +195,7 @@ def hacer_ficha(tipo: str, pais: str | None, producto: tuple[str, list[str]] | N
 class Ventana(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title(f"Fichas de comercio exterior · {marca.NOMBRE}")
+        self.title("Fichas de comercio exterior · " + marca.BAJADA.split("  //")[0])
         self.configure(bg="white")
         self.geometry("+60+10")  # arriba de todo, para que el botón no quede tapado por la barra de Windows
         self.tipo = tk.StringVar(value="pais")
