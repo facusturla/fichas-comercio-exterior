@@ -10,7 +10,7 @@ Versión del 11/12/2026. Datos de INDEC hasta octubre de 2026.
 
 ## Descargar el programa
 
-1. Bajar `Fichas.de.comercio.exterior.zip` desde la [última versión](https://github.com/facusturla/fichas-prom-argentina/releases/latest).
+1. Bajar `Fichas.de.comercio.exterior.zip` desde la [última versión](https://github.com/facusturla/fichas-comercio-exterior/releases/latest).
 2. Descomprimir el zip entero en cualquier carpeta.
 3. Abrir `Fichas de comercio exterior.exe`.
 
