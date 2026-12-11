@@ -730,6 +730,8 @@ def celdas(fila):
 def escribir_word(d: dict, destino: Path) -> None:
     import docx  # python-docx
 
+    if not PLANTILLA.exists():
+        raise Freno("El estilo «modelo» necesita una plantilla que esta edición no incluye. Usar el estilo por defecto.")
     doc = docx.Document(str(PLANTILLA))
     cuerpo = [el for el in doc.element.body if el.tag in (f"{W}p", f"{W}tbl")]
     forma = "".join("T" if el.tag == f"{W}tbl" else "P" for el in cuerpo)

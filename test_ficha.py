@@ -154,6 +154,7 @@ class Redaccion(unittest.TestCase):
 
 
 class Word(unittest.TestCase):
+    @unittest.skipUnless(fb.PLANTILLA.exists(), "esta edición no trae la plantilla del estilo «modelo»")
     def test_escribe_la_plantilla_sin_red(self):
         import docx
         with tempfile.TemporaryDirectory() as tmp:
