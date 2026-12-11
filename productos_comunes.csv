@@ -1,0 +1,53 @@
+nombre;codigos;aclaracion
+carne bovina;0201 0202;fresca, refrigerada y congelada
+carne de pollo;0207
+langostinos y camarones;0306
+pescados congelados y filetes;0303 0304
+calamares y otros moluscos;0307
+lácteos;0401 0402 0404 0405 0406
+leche en polvo;0402
+quesos;0406
+miel;0409
+ajos;070320
+porotos y otras legumbres;0713
+limones;080550
+peras y manzanas;0808
+uvas frescas y pasas;0806
+arándanos;081040
+té;0902
+yerba mate;0903
+trigo;1001
+cebada;1003
+maíz;1005
+arroz;1006
+sorgo;1007
+harina de trigo;1101
+malta;1107
+soja en grano;1201
+maní;1202
+semillas de girasol;1206
+aceite de soja;1507
+aceite de oliva;1509
+aceite de girasol;1512
+azúcar;1701
+golosinas y chocolates;1704 1806
+vinos;2204;incluye espumosos, fraccionados, a granel y mostos de uva
+harina y pellets de soja;2304
+alimento para mascotas y animales;2309
+tabaco;2401
+minerales de cobre;2603
+petróleo crudo;2709
+gas natural y gas licuado;2711
+carbonato de litio;283691
+medicamentos;3004
+biodiésel;3826
+cueros;4104 4107
+lana;5101 5105
+plata;7106
+oro;7108
+tubos de acero sin costura;7304
+aluminio;7601
+maquinaria agrícola;8432 8433
+autos;8703
+pick-ups y camiones;8704
+autopartes;8708
